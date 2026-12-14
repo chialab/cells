@@ -1,5 +1,2 @@
-@import '../index.css';
-@import '../breakpoints/viewport-640.css';
-@import '../breakpoints/viewport-640-768.css';
-@import '../breakpoints/viewport-768-1024.css';
-@import '../breakpoints/viewport-1024-1280.css';
+/* Kept for backward compatibility: the preset moved to `website/index.css`, and some consumers import this file by its path instead of through the package exports. */
+@import './website/index.css';
