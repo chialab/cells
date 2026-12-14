@@ -40,6 +40,10 @@ npm i @chialab/cells
 ```
 
 ```
+pnpm add @chialab/cells
+```
+
+```
 yarn add @chialab/cells
 ```
 
@@ -77,6 +81,22 @@ function updateViewportSize() {
 updateViewportSize();
 window.addEventListener('resize', updateViewportSize);
 ```
+
+---
+
+## Development
+
+The repository uses [pnpm](https://pnpm.io/) and Node.js 24.
+
+```sh
+pnpm install
+pnpm dev          # start the documentation page
+pnpm lint         # check formatting and lint rules with Biome
+pnpm format       # format the sources
+pnpm pages:build  # build the documentation page into ./public
+```
+
+Add a changeset with `pnpm changeset` for every change that must be released.
 
 ---
 

@@ -1,4 +1,4 @@
-import { Component, customElements, html, window } from '@chialab/dna';
+import { Component, define, html } from '@chialab/dna';
 
 export const DesignTokenType = {
     Spacing: 'spacing',
@@ -181,9 +181,11 @@ export class DesignToken extends Component {
         return html`<div class="design-token__wrapper px-2 py-1 radius-1 elevation-2">
             ${this.renderTokens()}
             <p class=${`design-token__paragrapgh ${!this.name ? this.rule : ''}`}>
-                ${this.slotChildNodes.length
-                    ? html`<slot />`
-                    : 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nobis blanditiis, obcaecati ex earum sunt mollitia voluptatem dignissimos! Culpa vitae, quas cum asperiores aspernatur dolor deserunt unde hic nostrum quod molestiae.'}
+                ${
+                    this.slotChildNodes.length
+                        ? html`<slot />`
+                        : 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nobis blanditiis, obcaecati ex earum sunt mollitia voluptatem dignissimos! Culpa vitae, quas cum asperiores aspernatur dolor deserunt unde hic nostrum quod molestiae.'
+                }
             </p>
         </div>`;
     }
@@ -193,9 +195,11 @@ export class DesignToken extends Component {
             <p
                 class=${`design-token__paragrapgh f-3 ${!this.name ? this.rule : ''}`}
                 style=${{ fontFamily: `var(${this.name})` }}>
-                ${this.slotChildNodes.length
-                    ? html`<slot />`
-                    : 'Lorem ipsum dolor, sit amet consectetur adipisicing elit.'}
+                ${
+                    this.slotChildNodes.length
+                        ? html`<slot />`
+                        : 'Lorem ipsum dolor, sit amet consectetur adipisicing elit.'
+                }
             </p>
             ${this.renderTokens()}
         </div>`;
@@ -206,9 +210,11 @@ export class DesignToken extends Component {
             <p
                 class=${`design-token__paragrapgh ${!this.name ? this.rule : ''}`}
                 style=${{ fontSize: `var(${this.name})` }}>
-                ${this.slotChildNodes.length
-                    ? html`<slot />`
-                    : 'Lorem ipsum dolor, sit amet consectetur adipisicing elit.'}
+                ${
+                    this.slotChildNodes.length
+                        ? html`<slot />`
+                        : 'Lorem ipsum dolor, sit amet consectetur adipisicing elit.'
+                }
             </p>
             ${this.renderTokens()}
         </div>`;
@@ -219,9 +225,11 @@ export class DesignToken extends Component {
             <p
                 class=${`design-token__paragrapgh f-3 ${!this.name ? this.rule : ''}`}
                 style=${{ fontWeight: `var(${this.name})` }}>
-                ${this.slotChildNodes.length
-                    ? html`<slot />`
-                    : 'Lorem ipsum dolor, sit amet consectetur adipisicing elit.'}
+                ${
+                    this.slotChildNodes.length
+                        ? html`<slot />`
+                        : 'Lorem ipsum dolor, sit amet consectetur adipisicing elit.'
+                }
             </p>
             ${this.renderTokens()}
         </div>`;
@@ -263,4 +271,4 @@ export class DesignToken extends Component {
     }
 }
 
-customElements.define('cells-design-token', DesignToken);
+define('cells-design-token', DesignToken);
