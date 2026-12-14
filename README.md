@@ -69,9 +69,13 @@ The file has the values of the default theme, with `calc()` expressions resolved
 
 ---
 
-## Correctly set `--window-width` variable.
+## Viewport width and scrollbars
 
-Viewport units (`vw`, `vh`) do not take into account scrollbars width. To solve this problem we have introduced the `--window-width` variable that can be set using the following JavaScript snippet:
+Viewport units (`vw`, `vh`) include the width of the scrollbars. Below 1280px, the breakpoints measure the viewport with container query units instead: `body` is an inline-size container, and `--viewport` is `100cqi`, the width of `body` without the scrollbar. Browsers without container query units use `100vw`.
+
+Since `body` is a container, `@container` queries without a name match it when no other container is closer.
+
+The `--window-width` variable overrides the measured width. Set it in browsers without container query units, or when the layout should follow another width:
 
 ```js
 function updateViewportSize() {

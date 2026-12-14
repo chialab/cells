@@ -2,4 +2,11 @@
     :root {
         --viewport: var(--window-width, 100vw);
     }
+
+    @supports (width: 1cqi) {
+        body {
+            container-type: inline-size;
+            --viewport: var(--window-width, 100cqi);
+        }
+    }
 }
