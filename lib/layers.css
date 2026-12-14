@@ -1,0 +1,16 @@
+@layer cells.base, cells.utilities;
+
+@import './globals.css' layer(cells.base);
+@import './spacing.css' layer(cells.base);
+@import './animations.css' layer(cells.base);
+@import './outline.css' layer(cells.base);
+@import './classes/typography.css' layer(cells.utilities);
+@import './classes/layout.css' layer(cells.utilities);
+@import './classes/paddings.css' layer(cells.utilities);
+@import './classes/margins.css' layer(cells.utilities);
+@import './classes/shadows.css' layer(cells.utilities);
+@import './classes/colors.css' layer(cells.utilities);
+@import './classes/borders.css' layer(cells.utilities);
+@import './classes/clamping.css' layer(cells.utilities);
+@import './classes/scrollbar.css' layer(cells.utilities);
+@import './classes/objects.css' layer(cells.utilities);
