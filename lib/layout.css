@@ -1,3 +1,9 @@
+@property --viewport {
+    syntax: '<length>';
+    inherits: true;
+    initial-value: 1280px;
+}
+
 :root {
     --gutter: var(--spacing, calc(var(--base, 0.25rem) * 4));
     --gap: var(--spacing, calc(var(--base, 0.25rem) * 4));

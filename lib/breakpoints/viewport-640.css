@@ -4,6 +4,13 @@
         --columns: 4;
     }
 
+    @supports (width: 1cqi) {
+        body {
+            container-type: inline-size;
+            --viewport: var(--window-width, 100cqi);
+        }
+    }
+
     .w-3,
     .w-4 {
         --w-span: 2;
