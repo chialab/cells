@@ -1,0 +1,2 @@
+/* Kept for backward compatibility: the preset moved to `website/index.css`, and some consumers import this file by its path instead of through the package exports. */
+@import './website/index.css';
