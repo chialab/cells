@@ -10,6 +10,7 @@
       "types": "./lib/types.d.ts",
       "default": "./lib/index.css"
     },
+    "./tokens.json": "./lib/cells.tokens.json",
     "./lib/*": {
       "types": "./lib/types.d.ts",
       "default": "./lib/*"
