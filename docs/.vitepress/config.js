@@ -9,7 +9,6 @@ export default defineConfig({
     base: '/cells/',
     outDir: '../public',
     appearance: 'force-auto',
-    srcExclude: ['Token.js', 'Token.css'],
 
     head: [['link', { rel: 'icon', href: '/cells/favicon.png' }]],
 
