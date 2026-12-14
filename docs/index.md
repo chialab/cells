@@ -6,7 +6,6 @@ title: Cells
 titleTemplate: A strongly opinionated modular utility-first CSS library
 
 hero:
-    name: Cells
     text: 'A strongly opinionated modular utility-first CSS library'
     actions:
         - theme: brand
