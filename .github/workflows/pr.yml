@@ -32,4 +32,4 @@ jobs:
         run: pnpm lint
 
       - name: Build pages
-        run: pnpm pages:build
+        run: pnpm docs:build

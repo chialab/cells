@@ -29,6 +29,8 @@ Presets:
 
 -   **Website** configures the grid layout for each viewport (mobile 4 columns, tablet portrait 6 columns, tablet landscape 8 columns, desktop 12 columns)
 
+Read the documentation at [chialab.github.io/cells](https://chialab.github.io/cells/).
+
 ## Usage
 
 [![NPM](https://img.shields.io/npm/v/@chialab/cells.svg)](https://www.npmjs.com/package/@chialab/cells)
@@ -121,10 +123,10 @@ The repository uses [pnpm](https://pnpm.io/) and Node.js 24.
 
 ```sh
 pnpm install
-pnpm dev          # start the documentation page
+pnpm docs:dev     # start the documentation site
 pnpm lint         # check formatting and lint rules with Biome
 pnpm format       # format the sources
-pnpm pages:build  # build the documentation page into ./public
+pnpm docs:build   # build the documentation site into ./public
 ```
 
 Add a changeset with `pnpm changeset` for every change that must be released.
