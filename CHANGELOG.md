@@ -1,5 +1,11 @@
 # [1.4.0](https://github.com/chialab/cells/compare/v1.3.0...v1.4.0) (2022-04-19)
 
+## 1.8.0
+
+### Minor Changes
+
+- be23549: Export the design tokens as a DTCG 2025.10 file, `@chialab/cells/tokens.json`.
+
 ## 1.7.1
 
 ### Patch Changes
