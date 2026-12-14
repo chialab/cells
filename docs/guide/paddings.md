@@ -22,7 +22,7 @@
 | `pb-N` | `padding-bottom` |
 | `pl-N` | `padding-left` |
 
-`N` goes from `0` to `10` (`py-*` starts from `1`): `p-1` is `var(--padding)`, the others are `calc(var(--padding) * N)`.
+`N` goes from `0` to `10`: `p-1` is `var(--padding)`, the others are `calc(var(--padding) * N)`.
 
 ```html
 <article class="px-4 py-2">…</article>
