@@ -1,0 +1,2 @@
+minimumReleaseAgeExclude:
+  - "@chialab/vitepress-plugin-dtcg@0.1.0"

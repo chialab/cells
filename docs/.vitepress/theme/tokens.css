@@ -1,0 +1,16 @@
+/*
+ * The custom properties of Cells, read by the cards of the design tokens.
+ * Only the modules that declare variables are imported: the classes, the globals and the focus rules of the outline of the library
+ * would restyle the site.
+ */
+@import '../../../lib/spacing.css';
+@import '../../../lib/colors.css';
+@import '../../../lib/typography.css';
+@import '../../../lib/layout.css';
+@import '../../../lib/paddings.css';
+@import '../../../lib/margins.css';
+@import '../../../lib/borders.css';
+@import '../../../lib/shadows.css';
+@import '../../../lib/animations.css';
+@import '../../../lib/scrollbar.css';
+

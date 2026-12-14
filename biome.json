@@ -8,6 +8,7 @@
       "!.github/**/*",
       "!node_modules/**/*",
       "!public/**/*",
+      "!docs/.vitepress/**/*",
       "!**/*.md",
       "!**/*.html"
     ],
