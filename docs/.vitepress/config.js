@@ -64,6 +64,10 @@ export default defineConfig({
                 link: '/guide/',
             },
             {
+                text: 'Cascade layers',
+                link: '/guide/cascade-layers',
+            },
+            {
                 text: 'Foundations',
                 items: [
                     { text: 'Design tokens', link: '/guide/design-tokens' },

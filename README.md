@@ -57,33 +57,6 @@ and import it in your stylesheet:
 
 ---
 
-## Cascade layers
-
-The default stylesheets are not layered. To load **Cells** in [cascade layers](https://developer.mozilla.org/docs/Web/CSS/@layer), import the layered entrypoints instead:
-
-```css
-@import '@chialab/cells/lib/layers.css';
-/* or, with the website preset */
-@import '@chialab/cells/lib/presets/website-layers.css';
-```
-
-They declare two layers, in this order:
-
-* `cells.base`: global rules, outline and base tokens
-* `cells.utilities`: classes, their tokens and the breakpoints of the website preset
-
-Unlayered rules override layered ones, whatever their specificity: the rules of your project override **Cells** without matching its selectors. To place **Cells** among your own layers, declare the order before the import:
-
-```css
-@layer reset, cells, components;
-
-@import '@chialab/cells/lib/layers.css';
-```
-
-The class files import their own tokens, so most tokens are in `cells.utilities`. Override tokens outside the `cells` layers.
-
----
-
 ## Design tokens
 
 The tokens are also published as a [DTCG 2025.10](https://www.designtokens.org/tr/2025.10/format/) file, for design tools and documentation:
