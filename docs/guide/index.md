@@ -83,7 +83,7 @@ The modules in the root of `lib` declare the custom properties, the modules in `
 The **website** preset imports the whole library and configures the grid layout for each [viewport](/guide/viewport): 4 columns on mobile, 6 on tablet portrait, 8 on tablet landscape and 12 on desktop.
 
 ```css
-@import '@chialab/cells/lib/presets/website.css';
+@import '@chialab/cells/lib/presets/website/index.css';
 ```
 
 To load the library or the preset in cascade layers, see [Cascade layers](/guide/cascade-layers).

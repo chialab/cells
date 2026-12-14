@@ -11,6 +11,10 @@
       "default": "./lib/index.css"
     },
     "./tokens.json": "./tokens/cells.tokens.json",
+    "./lib/presets/website.css": {
+      "types": "./lib/types.d.ts",
+      "default": "./lib/presets/website/index.css"
+    },
     "./lib/*": {
       "types": "./lib/types.d.ts",
       "default": "./lib/*"

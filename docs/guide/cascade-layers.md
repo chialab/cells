@@ -9,7 +9,7 @@ The default stylesheets are not layered. To load **Cells** in [cascade layers](h
 ```
 
 ```css [Website preset]
-@import '@chialab/cells/lib/presets/website-layers.css';
+@import '@chialab/cells/lib/presets/website/layers.css';
 ```
 
 :::

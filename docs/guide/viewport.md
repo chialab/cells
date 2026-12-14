@@ -3,7 +3,7 @@
 The files of `lib/breakpoints` set `--viewport` and `--columns` for each width of the window. The **website** preset imports them all:
 
 ```css
-@import '@chialab/cells/lib/presets/website.css';
+@import '@chialab/cells/lib/presets/website/index.css';
 ```
 
 | File | Window | `--columns` | `w-*` classes |
