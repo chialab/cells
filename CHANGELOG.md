@@ -1,5 +1,19 @@
 # [1.4.0](https://github.com/chialab/cells/compare/v1.3.0...v1.4.0) (2022-04-19)
 
+## 1.9.0
+
+### Minor Changes
+
+- 0910daa: Add `lib/layers.css` and `lib/presets/website/layers.css`, which load the library in the `cells.base` and `cells.utilities` cascade layers. The default stylesheets are unchanged.
+  
+  The website preset moved to `lib/presets/website/index.css`. `lib/presets/website.css` still imports it.
+- 06e1a66: Remove the `Token` DNA component and the `./docs/*` export: the documentation now previews the tokens with `@chialab/vitepress-plugin-dtcg`.
+- 767a9fd: Measure the viewport without the scrollbar using container query units: below 1280px, `body` is an inline-size container and `--viewport` is `100cqi`. `--window-width` still overrides it, and `100vw` remains the fallback.
+
+### Patch Changes
+
+- 06e1a66: Add the missing `py-0` class.
+
 ## 1.8.0
 
 ### Minor Changes
