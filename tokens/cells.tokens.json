@@ -54,8 +54,8 @@
     "accent--text": {
       "$value": {
         "colorSpace": "srgb",
-        "components": [1.0, 1.0, 1.0],
-        "hex": "#ffffff"
+        "components": [0.0, 0.0, 0.0],
+        "hex": "#000000"
       }
     },
     "disabled": {
@@ -75,8 +75,8 @@
     "success": {
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.4196, 0.6863, 0.1137],
-        "hex": "#6baf1d"
+        "components": [0.3176, 0.5176, 0.0863],
+        "hex": "#518416"
       }
     },
     "success--text": {
@@ -117,8 +117,8 @@
     "info": {
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.0, 0.4667, 1.0],
-        "hex": "#0077ff"
+        "components": [0.0, 0.4431, 0.9529],
+        "hex": "#0071f3"
       }
     },
     "info--text": {
